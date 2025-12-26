@@ -1,0 +1,5 @@
+{
+  "name": "Five Nights at Freddy's 7",
+  "description": "A web-based 3D horror survival game using React and Three.js, featuring a custom introduction sequence, mask mechanics, and dynamic animatronic AI.",
+  "requestFramePermissions": []
+}
